@@ -1,0 +1,10 @@
+node_modules/
+*.class
+*.js.map
+typescript/**/*.js
+.DS_Store
+Thumbs.db
+.$*.bkp
+*.bkp
+.vscode/
+.idea/
